@@ -1,0 +1,35 @@
+{
+  "model": "deepseek-v4-flash",
+  "thinking": false,
+  "task": "zero-shot FOMC stance classification",
+  "test_rows": 459,
+  "macro_f1": 0.6150098189765266,
+  "accuracy": 0.6862745098039216,
+  "dovish_f1": 0.5615763546798028,
+  "hawkish_f1": 0.5033112582781456,
+  "neutral_f1": 0.7801418439716312,
+  "confusion_matrix_gold_rows_predicted_columns": {
+    "labels": [
+      "DOVISH",
+      "HAWKISH",
+      "NEUTRAL"
+    ],
+    "values": [
+      [
+        57,
+        4,
+        39
+      ],
+      [
+        16,
+        38,
+        52
+      ],
+      [
+        30,
+        3,
+        220
+      ]
+    ]
+  }
+}

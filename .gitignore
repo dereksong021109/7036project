@@ -1,0 +1,8 @@
+fomc_cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+fomc_outputs/qwen_cuda_adapter/
+fomc_outputs/qwen_mlx_adapter.safetensors
+fomc_outputs/llama_adapter/
