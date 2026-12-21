@@ -46,6 +46,7 @@ The notebook also supports a 4-bit MLX LoRA run on Apple Silicon with `FOMC_BACK
 
 - Model base weights and LoRA adapters are not stored here; the notebook regenerates the adapters from the pinned checkpoints.
 - No API keys or secrets are included.
+
 ## License & attribution
 
 - **Data**: [gtfintechlab/fomc_communication](https://huggingface.co/datasets/gtfintechlab/fomc_communication) is published under CC BY-NC 4.0. Please cite Shah, Paturi & Chava (2023), *Trillion Dollar Words: A New Financial Dataset, Task & Market Analysis*, ACL.
