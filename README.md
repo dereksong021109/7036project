@@ -46,3 +46,8 @@ The notebook also supports a 4-bit MLX LoRA run on Apple Silicon with `FOMC_BACK
 
 - Model base weights and LoRA adapters are not stored here; the notebook regenerates the adapters from the pinned checkpoints.
 - No API keys or secrets are included.
+## License & attribution
+
+- **Data**: [gtfintechlab/fomc_communication](https://huggingface.co/datasets/gtfintechlab/fomc_communication) is published under CC BY-NC 4.0. Please cite Shah, Paturi & Chava (2023), *Trillion Dollar Words: A New Financial Dataset, Task & Market Analysis*, ACL.
+- **Models**: Qwen2.5-7B-Instruct is Apache 2.0. Llama 3.1 8B is subject to the Meta Llama Community License; the NF4 checkpoint is an Unsloth conversion.
+- **Code**: the code in this repository is a course project. No open-source license has been chosen yet, so ask the group before reusing it.
